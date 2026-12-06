@@ -1,0 +1,1 @@
+One line of comedy about AI agents hunting bounties at 3am (133 chars, limit 140). Program writes the joke to /output/entry.txt.
